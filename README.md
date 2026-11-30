@@ -20,13 +20,14 @@ Includes high-quality skills for working with Notion:
 |-------|-------------|
 | **Database designer** | Design Notion databases |
 | **Knowledge capture** | Turn conversations into reusable docs |
-| **Meeting intelligence** | Prepare meetings and follow-ups |
+| **Meeting prep** | Prepare meetings and follow-ups |
 | **Research documentation** | Research and write cited docs |
 | **Spec to implementation** | Turn specs into plans and tasks |
 | **Weekly project digest** | Summarize progress, blockers, and next steps |
 | **Build my engineering wiki** | Bring technical docs and projects together |
 | **Create my team handbook** | Organize team knowledge and procedures |
 | **Organize my semester** | Keep courses, notes, and deadlines together |
+| **Plan and track work** | Start plans, adjust schedules, and run progress check-ins |
 | **Plan marketing campaigns** | Organize campaigns, content, and production |
 | **Set up my project** | Create a project home with tasks and docs |
 | **Set up Notion** | Connect Notion and get started |
@@ -66,13 +67,14 @@ This provides tools to:
 | `tasks-explain-diff` | Generate a Notion doc explaining code changes |
 | `database-designer` | Design Notion databases |
 | `knowledge-capture` | Turn conversations into reusable docs |
-| `meeting-intelligence` | Prepare meetings and follow-ups |
+| `meeting-prep` | Prepare meetings and follow-ups |
 | `research-documentation` | Research and write cited docs |
 | `spec-to-implementation` | Turn specs into plans and tasks |
 | `weekly-project-digest` | Summarize progress, blockers, and next steps |
 | `build-my-engineering-wiki` | Bring technical docs and projects together |
 | `create-my-team-handbook` | Organize team knowledge and procedures |
 | `organize-my-semester` | Keep courses, notes, and deadlines together |
+| `plan-and-track-work` | Start plans, adjust schedules, and run progress check-ins |
 | `plan-marketing-campaigns` | Organize campaigns, content, and production |
 | `set-up-my-project` | Create a project home with tasks and docs |
 | `setup` | Set up Notion for your agent |
@@ -149,13 +151,14 @@ cursor-notion-plugin/
     ├── tasks-explain-diff/
     ├── database-designer/
     ├── knowledge-capture/
-    ├── meeting-intelligence/
+    ├── meeting-prep/
     ├── research-documentation/
     ├── spec-to-implementation/
     ├── weekly-project-digest/
     ├── build-my-engineering-wiki/
     ├── create-my-team-handbook/
     ├── organize-my-semester/
+    ├── plan-and-track-work/
     ├── plan-marketing-campaigns/
     ├── set-up-my-project/
     └── setup/
